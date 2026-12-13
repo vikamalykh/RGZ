@@ -149,3 +149,7 @@ def test_rework_and_accept(item):
     act(item, 'check_scores', 'commission')
     act(item, 'send_to_decision', 'system')
     assert act(item, 'approve', 'commission').json()['status'] == 'accepted'
+
+#проверяем защиту ветки
+def test_branch_protection():
+    assert False
