@@ -15,3 +15,5 @@ http://localhost:8000/health
 ## Остановка приложения
 
 docker compose down
+
+## CI/CD
